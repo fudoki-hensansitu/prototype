@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "typescript": "7.0.2",
-    "vite": "8.4.0",
-    "void": "1.12.2"
+    "vite": "8.4.1",
+    "void": "1.13.1"
   }
 }
